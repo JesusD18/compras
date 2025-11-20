@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Profesional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Tienda Profesional</h1>
+        <button class="btn-carrito" onclick="toggleModal()">
+            🛒 <span id="contador">0</span>
+        </button>
+    </header>
+
+    <div class="catalogo">
+
+        <div class="producto">
+            <img src="https://via.placeholder.com/300" alt="Producto 1">
+            <h3>Producto 1</h3>
+            <p class="precio">$100</p>
+            <button class="btn" onclick="agregarCarrito('Producto 1',100)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="https://via.placeholder.com/300" alt="Producto 2">
+            <h3>Producto 2</h3>
+            <p class="precio">$150</p>
+            <button class="btn" onclick="agregarCarrito('Producto 2',150)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="https://via.placeholder.com/300" alt="Producto 3">
+            <h3>Producto 3</h3>
+            <p class="precio">$200</p>
+            <button class="btn" onclick="agregarCarrito('Producto 3',200)">Agregar al carrito</button>
+        </div>
+
+    </div>
+
+    <!-- MODAL DEL CARRITO -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2>Carrito de Compras</h2>
+
+            <ul id="lista"></ul>
+
+            <h3>Total: $<span id="total">0</span></h3>
+
+            <div class="acciones">
+                <button class="btn-cerrar" onclick="toggleModal()">Cerrar</button>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+        </div>
+    </div>
+
+<script src="app.js"></script>
+</body>
+</html>
